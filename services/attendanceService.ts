@@ -47,6 +47,7 @@ export const Attendance = {
     return {
       status: 'success',
       message: `Attendance marked for ${studentName}`,
+
       txHash,
       blockchainVerification: 'Hash recorded on Solana',
     };
